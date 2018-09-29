@@ -13,4 +13,4 @@
 </img>
 
 ***AVI*** - available<br></br>
-***UAC*** - unavailable<br></br>
+***UAV*** - unavailable<br></br>
